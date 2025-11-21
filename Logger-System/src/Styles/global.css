@@ -1,0 +1,76 @@
+/* Import */
+@import url('https://fonts.googleapis.com/css2?family=Jersey+25&display=swap');
+
+/* .jersey-25-regular {
+			font-family: "Jersey 25", sans-serif;
+			font-weight: 400;
+			font-style: normal;
+		} 
+*/
+
+/* Import */
+
+h1 , h2 , button, small , .InputLabel , #CheckboxLabel {
+	text-transform: uppercase ;
+}
+
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	color: #ffffff;
+}
+
+html , body {
+	height: 100%;
+}
+
+body {
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	gap: 0.5rem;
+	background: #590052;
+		background: -webkit-linear-gradient(180deg, rgba(89, 0, 82, 1) 0%, rgba(125, 0, 115, 1) 53%, rgba(150, 0, 138, 1) 100%);
+		background: -moz-linear-gradient(180deg, rgba(89, 0, 82, 1) 0%, rgba(125, 0, 115, 1) 53%, rgba(150, 0, 138, 1) 100%);
+		background: linear-gradient(180deg, rgba(89, 0, 82, 1) 0%, rgba(125, 0, 115, 1) 53%, rgba(150, 0, 138, 1) 100%);
+	filter: progid:DXImageTransform.Microsoft.gradient(startColorstr="#590052", endColorstr="#96008A", GradientType=0);
+}
+
+	h1 {
+		font-size: 3.5rem;
+		text-shadow: .25rem .375rem .125rem rgba(0, 0, 0, 0.52);
+		font-family: "Jersey 25", sans-serif;
+	}
+
+	h2 {
+		font-size: 3.0rem ;
+		text-shadow: .25rem .375rem .125rem rgba(0, 0, 0, 0.52);
+		font-family: "Jersey 25", sans-serif;
+	}
+
+	button {
+		background-color: #9b008e;
+		margin-top: .3125rem;
+		padding: .625rem 6.25rem;
+		font-size: 2.5rem;
+		font-weight: 700;
+		font-family: "Jersey 25", sans-serif;
+		border: none;
+		border-radius: 1.25rem;
+		cursor: pointer;
+			box-shadow: .625rem .625rem 1.5625rem -0.3125rem rgba(0, 0, 0, 0.75);
+			-webkit-box-shadow: .625rem .625rem 1.5625rem -0.3125rem rgba(0, 0, 0, 0.75);
+			-moz-box-shadow: .625rem .625rem 1.5625rem -0.3125rem rgba(0, 0, 0, 0.75);
+		transition: 0.25s;
+
+			
+	}
+
+		button:hover {
+			margin-top: .0625rem;
+			border: solid 4px white;
+			background: #590052;
+				background: linear-gradient(90deg, rgba(89, 0, 82, 1) 0%, rgba(125, 0, 115, 1) 53%, rgba(150, 0, 138, 1) 100%);
+		}

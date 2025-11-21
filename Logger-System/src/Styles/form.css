@@ -1,0 +1,113 @@
+
+
+form {
+	width: 27rem;
+	display: flex;
+	flex-direction: column;
+	font-family: "Jersey 25", sans-serif;
+
+		h1 {
+			margin-bottom: .3125rem;
+      font-size: 5.375rem
+		}
+}
+
+	.InputsDiv {
+		display: flex;
+		width: 100%;
+		
+		flex-direction: column;
+		align-items: start;
+		gap: .9375rem;
+	  
+		.InputLabel {
+			font-size: 12px;
+			color: rgba(0,0,0, 0.800);
+		}
+
+		.InputCustonClass {
+			width: 100%;
+			height: 150%;
+			margin-top: 2px;
+			border: none;
+			outline: black;
+			color: rgba(0, 0, 0, 0.925);
+		}
+		
+		.InputsDivI {
+			display: flex;
+			flex-direction: column;
+			background-color: white;
+			width: 100%;
+			height: 3.90rem;
+			border-radius: .625rem;
+			padding: .5rem;
+			box-shadow: .625rem .625rem 1.5625rem -0.3125rem rgba(0, 0, 0, 0.75);
+				-webkit-box-shadow: .625rem .625rem 1.5625rem -0.3125rem rgba(0, 0, 0, 0.75);
+				-moz-box-shadow: .625rem .625rem 1.5625rem -0.3125rem rgba(0, 0, 0, 0.75);
+			transition: 0.15s;
+		}
+
+		.InputsDivI:hover {
+			margin-top: .125rem;
+			margin-bottom: .125rem;
+			border: .200rem solid black; 
+		}
+
+	}
+
+
+
+.Recovery {
+	display: flex;
+	flex-direction: column;
+	margin-top: .625rem;
+	gap: 0.3rem;
+
+	small {
+		font-size: 1.2rem;
+		text-shadow: .25rem .375rem .125rem rgba(0, 0, 0, 0.52);
+	}
+}
+
+	.InputCustonClass::placeholder {
+	color: rgba(0, 0, 0, 0.582);
+  font-size: 1.25rem;
+	padding: .25rem;
+	text-transform: uppercase;
+	}
+
+	.InputCustonClass:hover {
+		border-bottom: 1px solid rgba(0, 0, 0, 0.925);
+	}
+
+
+button {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	width: 100%;
+		button:hover {
+			border: solid white .0125rem;
+		}
+}
+
+#Checkbox {
+	display: felx;
+	flex-direction: row;
+	align-items: center;
+	justify-content: center;
+	width: 1.25rem;
+	height: 1.25rem;
+
+		
+		
+	
+}
+
+#CheckboxLabel {
+	text-align: center;
+	justify-content: center;
+	font-size: 1.875rem;
+	text-shadow: .200rem .250rem .125rem rgba(0, 0, 0, 0.52);
+}

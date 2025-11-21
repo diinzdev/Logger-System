@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+		<meta 
+		charset="UTF-8"
+		/>
+		<meta 
+		name="viewport" 
+		content="width=device-width, initial-scale=1.0"
+		/>
+		<link 
+		rel="stylesheet" 
+		href="/src/Styles/global.css"
+		/>
+		<link 
+		rel="stylesheet" 
+		href="/src/Styles/form.css" 
+		/>
+
+		<title> Login | Logger System </title>
+
+</head>
+	<body>
+		<form>
+			<h1>Login</h1>
+				<div class="InputsDiv">
+					<div class="InputsDivI">
+						<label class="InputLabel" for="UserName-Login"> UserName :</label>
+						<input
+						class="InputCustonClass" 
+						id="UserName-Login" 
+						type="text"
+						placeholder="USerName"	
+						/>
+					</div>
+					<div class="InputsDivI">
+						<label class="InputLabel" for="PassWord-Login"> password : </label>
+						<input 
+						class="InputCustonClass" 
+						id="PassWord-Login" 
+						type="password" 
+						placeholder="password" 
+						/>
+					</div>
+					<div class="show">
+						<input 
+						id="Checkbox"
+						type="checkbox"  
+						/>
+						<label id="CheckboxLabel" for="Checkbox-Login"> Show password</label>
+					</div>
+						<button id="Button-Login">Login</button>
+					<div class="Recovery">
+						<small> forgot you password? Recover <a href="recovery.html">Here</a>.</small>
+						<small> Dont't have an account? Register <a href="register.html">Here</a>.</small>
+					</div>
+				</div>
+		</form>
+		<script src="/src/scripts/login.js"></script>
+	
+	</body>
+</html>

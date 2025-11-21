@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	<link rel="stylesheet" href="/src/Styles/global.css" />
+	<link rel="stylesheet" href="/src/Styles/form.css" />
+
+	<title> Recovery | Logger System </title>
+
+</head>
+
+<body>
+	<form>
+		<h1>Recovery</h1>
+		<div class="InputsDiv">
+			<div class="InputsDivI">
+				<label class="InputLabel" for="UserName-Recovery"> UserName :</label>
+				<input class="InputCustonClass" id="UserName-Recovery" type="text" placeholder="USerName" />
+			</div>
+			<div class="InputsDivI">
+				<label class="InputLabel" for="New-PassWord-Recovery"> password : </label>
+				<input class="InputCustonClass" id="New-PassWord-Recovery" type="password" placeholder="new password" />
+			</div>
+			<div class="InputsDivI">
+				<label class="InputLabel" for="New-PassWord-Recovery"> password : </label>
+				<input class="InputCustonClass" id="Confirm-New-PassWord-Recovery" type="password" placeholder="confirm new password" />
+			</div>
+			<div class="show">
+				<input id="Checkbox-Recovery" type="checkbox" />
+				<label id="CheckboxLabel" for="Checkbox-Recovery"> Show password</label>
+			</div>
+			<button  id="Button-Recovery">Recovery</button>
+			<div class="Recovery">
+				<small> Dont't have an account? Register <a href="register.html">Here</a>.</small>
+			</div>
+		</div>
+	</form>
+	<script src="/src/scripts/recovery.js"></script>
+
+</body>
+
+</html>
